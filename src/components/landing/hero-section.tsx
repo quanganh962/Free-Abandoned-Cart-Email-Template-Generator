@@ -16,11 +16,10 @@ const HeroSection = ({ formId }: { formId: string }) => {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div className="text-center lg:text-left">
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold font-headline tracking-tighter">
-            Abandoned Cart Email Templates Generator
-            <span className="text-primary"> – Free Online Tool</span>
+            Free Abandoned Cart Email Template Generator
           </h1>
           <p className="mt-6 text-lg text-foreground/80 max-w-xl mx-auto lg:mx-0">
-            Generate high-converting abandoned cart emails with AI in seconds.
+            Use our free tool to generate high-converting abandoned cart emails with AI in seconds.
           </p>
           <div className="mt-8 flex justify-center lg:justify-start">
             <Button
@@ -28,7 +27,7 @@ const HeroSection = ({ formId }: { formId: string }) => {
               onClick={scrollToForm}
               className="font-headline font-semibold bg-gradient-to-r from-[#FF4D6D] to-[#FF758C] text-primary-foreground hover:opacity-90 shadow-lg"
             >
-              Try It Now <ArrowRight className="ml-2 h-5 w-5" />
+              Generate Emails Now <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
           </div>
         </div>
