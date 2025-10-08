@@ -7,6 +7,7 @@ import Faq from '@/components/landing/faq';
 import CrossSell from '@/components/landing/cross-sell';
 import MoreTools from '@/components/landing/more-tools';
 import Footer from '@/components/landing/footer';
+import HeroContent from '@/components/landing/hero-content';
 
 export default function Home() {
   const formId = "email-generator-form";
@@ -14,7 +15,9 @@ export default function Home() {
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
       <main className="flex-grow">
-        <HeroSection formId={formId} />
+        <HeroContent>
+          <HeroSection formId={formId} />
+        </HeroContent>
         <EmailGeneratorTool id={formId} />
         <HowToUse />
         <Features />
