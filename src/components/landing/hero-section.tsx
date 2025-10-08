@@ -19,7 +19,7 @@ const HeroSection = ({ formId }: { formId: string }) => {
             Free Abandoned Cart Email Template Generator
           </h1>
           <p className="mt-6 text-lg text-foreground/80 max-w-xl mx-auto lg:mx-0">
-            Use our free tool to generate high-converting abandoned cart emails with AI in seconds.
+            Use our free AI-powered tool to generate high-converting abandoned cart email templates in seconds.
           </p>
           <div className="mt-8 flex justify-center lg:justify-start">
             <Button
