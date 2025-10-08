@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "A 3D illustration of a shopping cart and an envelope, representing email marketing for e-commerce.",
-      "imageUrl": "https://picsum.photos/seed/cartping1/800/600",
-      "imageHint": "shopping cart envelope 3d illustration"
+      "description": "An illustration representing email marketing for recovering abandoned e-commerce shopping carts.",
+      "imageUrl": "https://picsum.photos/seed/cartrecovery/800/600",
+      "imageHint": "ecommerce email marketing"
     },
     {
       "id": "dingdoong-logo",
