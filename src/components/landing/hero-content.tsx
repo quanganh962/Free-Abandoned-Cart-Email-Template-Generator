@@ -1,12 +1,8 @@
-import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import HeroSection from './hero-section';
 import { Button } from '../ui/button';
 import { ArrowRight } from 'lucide-react';
 
 const HeroContent = ({ formId }: { formId: string }) => {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-image');
-
   return (
     <section className="container mx-auto px-4 py-16 sm:py-24 lg:py-32">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -29,18 +25,25 @@ const HeroContent = ({ formId }: { formId: string }) => {
             </Button>
           </HeroSection>
         </div>
-        <div className="flex justify-center items-center">
-          {heroImage && (
-            <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
-              width={600}
-              height={450}
-              className="rounded-2xl shadow-2xl object-cover"
-              data-ai-hint={heroImage.imageHint}
-              priority
-            />
-          )}
+        <div className="flex justify-center items-center p-8">
+            <svg
+                width="100%"
+                height="100%"
+                viewBox="0 0 512 512"
+                xmlns="http://www.w3.org/2000/svg"
+                className="w-full max-w-sm h-auto drop-shadow-2xl"
+                >
+                <defs>
+                    <linearGradient id="hero-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style={{ stopColor: 'rgb(100, 200, 255)', stopOpacity: 1 }} />
+                    <stop offset="100%" style={{ stopColor: 'rgb(200, 100, 255)', stopOpacity: 1 }} />
+                    </linearGradient>
+                </defs>
+                <path
+                    fill="url(#hero-gradient)"
+                    d="M48 64h416c17.7 0 32 14.3 32 32v320c0 17.7-14.3 32-32 32H48c-17.7 0-32-14.3-32-32V96c0-17.7 14.3-32 32-32zm204.8 192.8L464 112H48l212.8 144.8zM48 416h416V148.2L256 295.1 48 148.2V416z"
+                />
+            </svg>
         </div>
       </div>
     </section>
