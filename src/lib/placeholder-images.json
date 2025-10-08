@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "An illustration representing email marketing for recovering abandoned e-commerce shopping carts.",
-      "imageUrl": "https://picsum.photos/seed/illustration/800/600",
-      "imageHint": "shopping cart illustration"
+      "description": "A modern workspace, representing the email template generator tool.",
+      "imageUrl": "https://picsum.photos/seed/workspace/800/600",
+      "imageHint": "modern workspace"
     },
     {
       "id": "dingdoong-logo",
