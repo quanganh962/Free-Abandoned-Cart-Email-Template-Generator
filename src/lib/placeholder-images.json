@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-image",
-      "description": "A solid black background for a minimalist hero section.",
-      "imageUrl": "https://placehold.co/800x600/000000/000000.png",
-      "imageHint": "solid black"
+      "description": "A colorful illustration representing email marketing for an email generator tool.",
+      "imageUrl": "https://picsum.photos/seed/email-icon/800/600",
+      "imageHint": "email marketing illustration"
     },
     {
       "id": "dingdoong-logo",
