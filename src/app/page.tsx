@@ -1,5 +1,4 @@
 import Header from '@/components/landing/header';
-import HeroSection from '@/components/landing/hero-section';
 import EmailGeneratorTool from '@/components/landing/email-generator-tool';
 import HowToUse from '@/components/landing/how-to-use';
 import Features from '@/components/landing/features';
@@ -15,9 +14,7 @@ export default function Home() {
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
       <main className="flex-grow">
-        <HeroContent>
-          <HeroSection formId={formId} />
-        </HeroContent>
+        <HeroContent formId={formId} />
         <EmailGeneratorTool id={formId} />
         <HowToUse />
         <Features />
