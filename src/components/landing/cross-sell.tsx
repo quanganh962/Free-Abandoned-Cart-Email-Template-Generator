@@ -25,9 +25,9 @@ const CrossSell = () => {
                                 alt="Logo for the DingDoong app."
                                 width={150}
                                 height={150}
-                                className="rounded-full shadow-2xl"
+                                className="shadow-2xl"
+                                style={{ borderRadius: '10px' }}
                             />
-                             <span className="text-4xl font-bold font-headline text-white tracking-wider">DingDoong</span>
                         </div>
                     </div>
                 </Card>
